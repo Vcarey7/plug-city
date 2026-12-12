@@ -5,11 +5,13 @@
 A complete FiveM (GTA V) roleplay server you can deploy in about 15 minutes with txAdmin. Built on the **Qbox** framework with the ox suite, then branded and hardened by Digital Plug Co.
 
 **What's in the city**
-- Qbox core with jobs, gangs, police/EMS, garages, housing-ready apartments, banking, shops and vehicle shop (from the Qbox Stable recipe)
-- ox_inventory, ox_target, ox_lib, ox_doorlock, ox_fuel, NPWD phone, pma-voice
+- Qbox core (characters, jobs, gangs, money) with spawn selector, garages, vehicle customs, HUD, boss menus, admin menu, prison, diving and a truck robbery, from the Qbox Stable recipe
+- ox_inventory, ox_target, ox_lib, ox_doorlock, ox_fuel, NPWD phone, pma-voice radio and voice, clothing (illenium-appearance), emotes
 - **Plug City branding:** gold loading screen with the Plug City logo, welcome message
 - **plug_welcome:** city rules on first join (must accept), `/rules`, `/discord`, and `/report` that alerts online staff
 - **plug-ops:** nightly database + file backups with 14-day retention, and a restore guide
+
+**Not included yet (next packs):** police and EMS jobs, shops and banking, vehicle dealership, apartments/housing. Add them from the Qbox and Overextended catalogs, or wait for the Plug City job packs.
 
 ## Deploy (server owner)
 
