@@ -9,6 +9,9 @@ A complete FiveM (GTA V) roleplay server you can deploy in about 15 minutes with
 - ox_inventory, ox_target, ox_lib, ox_doorlock, ox_fuel, NPWD phone, pma-voice radio and voice, clothing (illenium-appearance), emotes
 - **Plug City branding:** gold loading screen with the Plug City logo, welcome message
 - **plug_welcome:** city rules on first join (must accept), `/rules`, `/discord`, and `/report` that alerts online staff
+- **Plug World** (see [docs/PLUG_WORLD.md](docs/PLUG_WORLD.md)):
+  - **BizOS** (`dpc_bizos`): player-owned businesses with a map blip, staff ranks, hiring and a server-side bank ledger
+  - **Jobs and missions** (`dpc_jobs`): clock in, pick missions from a jobs board, get paid. Courier (anyone), Corner Store and Mechanic (work at a business). Every step is checked by the server (place, time, travel speed, work vehicle), so missions can't be cheated
 - **plug-ops:** nightly database + file backups with 14-day retention, and a restore guide
 
 **Not included yet (next packs):** police and EMS jobs, shops and banking, vehicle dealership, apartments/housing. Add them from the Qbox and Overextended catalogs, or wait for the Plug City job packs.
