@@ -1,0 +1,42 @@
+# Plug City additions, appended after the upstream Qbox Stable tasks (see build.py).
+# The upstream tasks end by deleting ./tmp, so these steps download into ./tmp-plug.
+  - action: download_github
+    src: Vcarey7/plug-city
+    ref: main
+    dest: ./tmp-plug
+
+  # Plug resources
+  - action: move_path
+    src: ./tmp-plug/resources/[plug]
+    dest: ./resources/[plug]
+
+  # Branding: loading-screen logo and city settings
+  - action: move_path
+    src: ./tmp-plug/assets/logo.png
+    dest: ./resources/[standalone]/loadscreen/html/assets/logo.png
+    overwrite: true
+
+  - action: move_path
+    src: ./tmp-plug/config/plug.cfg
+    dest: ./plug.cfg
+
+  - action: replace_string
+    mode: all_vars
+    file: ./plug.cfg
+
+  # Load plug.cfg last so its settings win over the Qbox defaults
+  - action: write_file
+    file: ./server.cfg
+    append: true
+    data: |
+
+      ## Plug City ##
+      exec plug.cfg
+
+  # Ops tools (backups) for the server owner
+  - action: move_path
+    src: ./tmp-plug/ops
+    dest: ./plug-ops
+
+  - action: remove_path
+    path: ./tmp-plug
